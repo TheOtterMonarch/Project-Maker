@@ -18,7 +18,7 @@ time.sleep(1.2)
 if lang == "py":
     py = open(folderpath + r"\main.py", "x")
     with open(folderpath + r"\main.py", "a") as f:
-        f.write('print("This was created by PyMaker! Feel free to delete this line.")\n')
+        f.write('print("This was created by Project-Maker! Feel free to delete this line.")\n')
         f.write('input()\n')
 elif lang == "C++":
     # Create extra folders
@@ -35,7 +35,7 @@ elif lang == "html":
 elif lang == "lua":
     py = open(folderpath + r"\main.lua", "x")
     with open(folderpath + r"\main.py", "a") as f:
-        f.write('print("This was created by PyMaker! Feel free to delete this line.")\n')
+        f.write('print("This was created by Project-Maker! Feel free to delete this line.")\n')
         f.write('input()\n')
 else:
     print("Language not recognised. Please restart the program and start again.")
@@ -52,8 +52,8 @@ print("Writing README file...")
 time.sleep(2)
 
 with open(folderpath + r"\README.txt", "a") as f:
-  f.write("This project template was automatically constructed by PyMaker.\n\n")
-  f.write("PyMaker is a program written in Python which creates a folder with a main code file and a README.txt file.\n\n")
+  f.write("This project template was automatically constructed by Project-Maker.\n\n")
+  f.write("Project-Maker is a program written in Python which creates a folder with a main code file and a README.txt file.\n\n")
   f.write("I would recommend adding who you are, what this is, contact details (if any), bug tracker (if any) and details on how to use this (if it isn't obvious) to this file.")
 
 print("Finalising...")
@@ -86,3 +86,4 @@ if isgame == "Y":
         os.makedirs(folderpath + r"\Assets")
 
 input("You can now press Enter to close this program.")
+
